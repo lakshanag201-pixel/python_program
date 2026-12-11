@@ -1,1 +1,1 @@
-print("Python Programming")
+print("Python")
